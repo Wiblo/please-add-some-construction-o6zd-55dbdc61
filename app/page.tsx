@@ -54,14 +54,26 @@
  */
 export default function HomePage() {
   return (
-    <div className="flex min-h-[60vh] flex-col items-center justify-center px-4 text-center">
-      <h1 className="text-4xl font-bold tracking-tight text-balance">
-        Home Page Under Construction
-      </h1>
-      <p className="mt-4 max-w-md text-lg text-muted-foreground">
-        This page is being customized for your business. Ask the AI to build
-        your home page with your brand and content.
-      </p>
-    </div>
+    <>
+      {/* Top construction tape */}
+      <div className="relative h-12 overflow-hidden bg-[repeating-linear-gradient(45deg,#ffed4e,#ffed4e_20px,#000_20px,#000_40px)]">
+        <div className="absolute inset-0 bg-[repeating-linear-gradient(45deg,transparent,transparent_10px,rgba(255,255,255,0.1)_10px,rgba(255,255,255,0.1)_20px)]" />
+      </div>
+
+      <div className="flex min-h-[60vh] flex-col items-center justify-center px-4 text-center">
+        <h1 className="text-4xl font-bold tracking-tight text-balance">
+          Home Page Under Construction
+        </h1>
+        <p className="mt-4 max-w-md text-lg text-muted-foreground">
+          This page is being customized for your business. Ask the AI to build
+          your home page with your brand and content.
+        </p>
+      </div>
+
+      {/* Bottom construction tape */}
+      <div className="relative h-12 overflow-hidden bg-[repeating-linear-gradient(-45deg,#ffed4e,#ffed4e_20px,#000_20px,#000_40px)]">
+        <div className="absolute inset-0 bg-[repeating-linear-gradient(-45deg,transparent,transparent_10px,rgba(255,255,255,0.1)_10px,rgba(255,255,255,0.1)_20px)]" />
+      </div>
+    </>
   )
 }
